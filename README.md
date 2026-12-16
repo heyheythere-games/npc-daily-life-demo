@@ -1,12 +1,13 @@
-# NPC Behavior & Daily Life System: playable demo
+# NPC Behavior & Daily Life System · Windows demo
 
-Play the demo of **NPC Behavior & Daily Life System**, an Unreal Engine plugin by heyheythere, before you buy it.
+Take bread from Mara to Tom in the field. Compare his food, memory and priorities before and after the delivery.
 
 ## Download
 
-- [Latest release](../../releases/latest): `NPCDemo-Win64.zip`, for Windows 10 or 11, 64-bit.
-- Unzip it anywhere and run `NPCDemo.exe`.
-- The demo shows the plugin's version 1.0.0, the same one sold on Fab.
+[Get the 64-bit Windows demo](https://github.com/heyheythere-games/npc-daily-life-demo/releases/latest) for Windows 10 or 11.
+Extract **NPCDemo-Win64.zip** and run **NPCDemo.exe**.
+
+This demo shows version 1.1.1. The version available on Fab may differ while updates are under review.
 
 ## Controls
 
@@ -23,10 +24,9 @@ Play the demo of **NPC Behavior & Daily Life System**, an Unreal Engine plugin b
 | Controls card | I | D-pad down |
 | Guide | G | D-pad right |
 | Save, load | F5, F9 |  |
-| Start over | R, twice | Menu, twice |
+| Start over and erase the demo save | R, twice | Menu, twice |
 | Pause | Esc |  |
 
 ## More
 
-- Guide: https://heyheythere.com/docs/npc-daily-life/
-- Support: spyridwn.pd@gmail.com
+[Illustrated guide](https://heyheythere.com/docs/npc-daily-life/) · [Support](mailto:spyridwn.pd@gmail.com)
