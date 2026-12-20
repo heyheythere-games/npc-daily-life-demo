@@ -9,7 +9,7 @@ For **Lunch Run**, save first, then press **L** or **D-pad Up** twice. Take one 
 [Get the 64-bit Windows demo](https://github.com/heyheythere-games/npc-daily-life-demo/releases/latest) for Windows 10 or 11.
 Extract **NPCDemo-Win64.zip** and run **NPCDemo.exe**.
 
-This demo shows version 1.2.0. The version available on Fab may differ while updates are under review.
+The 1.2.1 demo includes the new seated pose and checks that villagers reach the correct floor before going to bed. The version available on Fab may differ while updates are under review.
 
 ## Controls
 
@@ -32,4 +32,4 @@ This demo shows version 1.2.0. The version available on Fab may differ while upd
 
 ## More
 
-[Illustrated guide](https://heyheythere.com/docs/npc-daily-life/) · [Support](mailto:spyridwn.pd@gmail.com)
+[Get it on Fab](https://www.fab.com/listings/91319bc6-b1a5-49ac-92d9-357d2c3e5412) · [Illustrated guide](https://heyheythere.com/docs/npc-daily-life/) · [Support](mailto:spyridwn.pd@gmail.com)
